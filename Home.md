@@ -4,10 +4,11 @@ SB_Ejemplo1
 To compile the first example, you have to run first the script that set the enviroment.
 
 `W:\SpringBanchStuff\SB_Ejemplo1\bin>setenv.bat`
+
 `SETEANDO VARIABLES DE ENTORNO JAVA Y TOMCAT`
 
 To run the first example, you have a script too
-`C:\Users\Nico\Desktop\SpringBanchStuff\SB_Ejemplo1\bin>call setenv.bat`
+`C:\SpringBanchStuff\SB_Ejemplo1\bin>call setenv.bat`
 `SETEANDO VARIABLES DE ENTORNO JAVA Y TOMCAT`
 `Ejecutando Scheduler...`
 `dic 06, 2016 10:30:30 PM org.springframework.context.support.ClassPathXmlApplicationContext prepareRefresh`
