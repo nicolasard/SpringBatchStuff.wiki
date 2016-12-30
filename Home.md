@@ -7,6 +7,10 @@ To compile the first example, you have to run first the script that set the envi
 
 `SETEANDO VARIABLES DE ENTORNO JAVA Y TOMCAT`
 
+Then you have to compile it with Maven.
+mvn compile
+mvn package
+
 To run the first example, you have a script too
 
 `C:\SpringBanchStuff\SB_Ejemplo1\bin>call setenv.bat`
